@@ -2,41 +2,43 @@
 
 This repository contains a series of Python tutorials aimed at beginners. Each tutorial covers fundamental concepts and provides hands-on exercises to reinforce learning.
 
+This is for people who've never written Python before, or who know just enough to be dangerous and want a real foundation. Work through the notebooks in order and by the end you'll be able to write and debug your own Python scripts, work with core data structures, handle files, and use NumPy, Pandas, Matplotlib, and Seaborn to analyze and visualize data.
+
 
 
 ## Table of Contents
 
-1. [Introduction to Python](#1-introduction-to-python)
+1. [Introduction to Python](notebooks/1_Variables_Assignment_Math_Operations_Precedence_and_Print_Get.ipynb)
    - Basics of Python programming language, covering variables, assignment, mathematical operations, and the `print` function.
 
-2. [Data Types/Structures](#2-data-types-structures)
+2. [Data Types/Structures](notebooks/2_Data_Types.ipynb)
    - Exploring various data types in Python, understanding data structures, and working with them.
 
-3. [Comparison/Logical Operators/Conditional Statements](#3-comparison-logical-operators-condi)
+3. [Comparison/Logical Operators/Conditional Statements](notebooks/3_Comparison_Logical_Operators_Conditional_Statements.ipynb)
    - Learning about comparison and logical operators, along with conditional statements in Python.
 
-4. [Control Flow](#4-control-flow)
+4. [Control Flow](notebooks/4_For_While_Loops_Range_List_Comprehension.ipynb)
    - Understanding control flow in Python, including `for` and `while` loops, the `range` function, and list comprehensions.
 
-5. [Functions](#5-functions)
+5. [Functions](notebooks/5_Functions.ipynb)
    - In-depth coverage of functions in Python, including defining functions, parameters, return statements, and more.
 
-6. [Object Oriented Programming](#6-data-structures)
+6. [Object Oriented Programming](notebooks/6_Object_Oriented_Programming.ipynb)
    - Introduction to Object-Oriented Programming (OOP) concepts in Python, covering classes, objects, inheritance, and polymorphism.
 
-7. [File Handling](#7-file-handling)
+7. [File Handling](notebooks/7_File_Handling.ipynb)
    - Exploring file handling in Python, including reading from and writing to files.
 
-8. [NumPy Basics](#8-exception-handling)
+8. [NumPy Basics](notebooks/8_NumPy_Basics.ipynb)
    - Basic usage of NumPy, a powerful library for numerical computing in Python.
 
-9. [Data Visualization - Matplotlib](#9-modules-and-packages)
+9. [Data Visualization - Matplotlib](notebooks/9_Data_Visualization_with_matplotlib.ipynb)
    - Introduction to Matplotlib for creating various types of plots and visualizations.
 
-10. [Data Visualization - Seaborn](#10-introduction-to-object-oriented-programming)
+10. [Data Visualization - Seaborn](notebooks/10_Data_Visualization_with_Seaborn.ipynb)
     - Utilizing Seaborn for statistical data visualization and informative statistical graphics.
 
-11. [Pandas Basics](#10-introduction-to-object-oriented-programming)
+11. [Pandas Basics](notebooks/11_Python_Libraries_for_Data_Analysis_Pandas.ipynb)
     - Basics of Pandas library for data manipulation and analysis, including handling DataFrames and performing common operations.
 
 
@@ -57,7 +59,7 @@ The repository includes a 'data' directory containing sample datasets that you c
 - [Stock Price Data](data/stock_price_data.csv)
 - [Stocks](data/stocks.csv)
 
-Feel free to use these datasets and files in your notebooks to practice file handling, data manipulation and analysis.
+Use these datasets in your notebooks to practice file handling, data manipulation, and analysis.
 
 
 ## Class Notebooks
@@ -91,13 +93,10 @@ python hello_world.py
 </details>
 
 
-Feel free to explore each tutorial at your own pace. Happy coding!
+Work through each tutorial at your own pace, in order — each one builds on the last.
 
 ## Contributing
 Contributions are welcome! If you find issues or have suggestions for improvements, please open an issue or create a pull request.
 
 ## License
 This project is licensed under the [MIT License](/LICENSE.md).
-
-
-In this README, users are encouraged to use the sample datasets provided in the 'data' directory for practicing data manipulation and analysis.
