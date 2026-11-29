@@ -1,0 +1,12 @@
+# Internal working files: kept locally, never published.
+_internal/
+*.mmd
+desktop.ini
+
+# Local environment and editor clutter.
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Files the notebooks write when they run.
+spend_report.csv
