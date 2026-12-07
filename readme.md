@@ -13,8 +13,9 @@ The notebooks are numbered to match the newsletter lessons. The SQL lessons, 1 t
 | Notebook | What it covers |
 | --- | --- |
 | [10 - What Python Is](10-what-python-is.ipynb) | What Python is and why a data person needs it next to SQL, scripts vs notebooks, packages, and the restart-and-run-all habit. No code to write yet. |
+| [11 - First Python](11-first-python.ipynb) | Your first code: values, variables and types, arithmetic, why `/` and `//` differ from SQL's division, the numbers-stored-as-text trap, and f-strings. |
 
-More notebooks follow lesson by lesson: first Python (values, variables and types), lists, dictionaries, conditionals, loops, functions, errors, files, and two notebooks on pandas. The full plan is in the Course Overview.
+More notebooks follow lesson by lesson: lists, dictionaries, conditionals, loops, functions, errors, files, and two notebooks on pandas. The full plan is in the Course Overview.
 
 Each notebook has worked answers in [`solutions/`](solutions/) and interview-style questions with model answers in [`study-guides/`](study-guides/).
 
